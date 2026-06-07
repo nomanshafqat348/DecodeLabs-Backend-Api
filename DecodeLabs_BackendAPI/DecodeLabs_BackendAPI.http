@@ -1,0 +1,6 @@
+@DecodeLabs_BackendAPI_HostAddress = http://localhost:5095
+
+GET {{DecodeLabs_BackendAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

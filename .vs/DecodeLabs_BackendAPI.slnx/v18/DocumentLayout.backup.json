@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Noman\\source\\repos\\DecodeLabs Projects\\DecodeLabs_BackendAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F01E1648-85C3-CDBC-F187-6E3177BC1A66}|DecodeLabs_BackendAPI\\DecodeLabs_BackendAPI.csproj|c:\\users\\noman\\source\\repos\\decodelabs projects\\decodelabs_backendapi\\decodelabs_backendapi\\decodelabs_backendapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{F01E1648-85C3-CDBC-F187-6E3177BC1A66}|DecodeLabs_BackendAPI\\DecodeLabs_BackendAPI.csproj|solutionrelative:decodelabs_backendapi\\decodelabs_backendapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F01E1648-85C3-CDBC-F187-6E3177BC1A66}|DecodeLabs_BackendAPI\\DecodeLabs_BackendAPI.csproj|c:\\users\\noman\\source\\repos\\decodelabs projects\\decodelabs_backendapi\\decodelabs_backendapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F01E1648-85C3-CDBC-F187-6E3177BC1A66}|DecodeLabs_BackendAPI\\DecodeLabs_BackendAPI.csproj|solutionrelative:decodelabs_backendapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DecodeLabs_BackendAPI.http",
+              "DocumentMoniker": "C:\\Users\\Noman\\source\\repos\\DecodeLabs Projects\\DecodeLabs_BackendAPI\\DecodeLabs_BackendAPI\\DecodeLabs_BackendAPI.http",
+              "RelativeDocumentMoniker": "DecodeLabs_BackendAPI\\DecodeLabs_BackendAPI.http",
+              "ToolTip": "C:\\Users\\Noman\\source\\repos\\DecodeLabs Projects\\DecodeLabs_BackendAPI\\DecodeLabs_BackendAPI\\DecodeLabs_BackendAPI.http",
+              "RelativeToolTip": "DecodeLabs_BackendAPI\\DecodeLabs_BackendAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-07T17:17:06.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Noman\\source\\repos\\DecodeLabs Projects\\DecodeLabs_BackendAPI\\DecodeLabs_BackendAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "DecodeLabs_BackendAPI\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Noman\\source\\repos\\DecodeLabs Projects\\DecodeLabs_BackendAPI\\DecodeLabs_BackendAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "DecodeLabs_BackendAPI\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAFUAAABAAAAAAIAhwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T10:34:14.089Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
